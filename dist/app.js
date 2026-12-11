@@ -374,7 +374,7 @@
   // ---------- Today at the club ----------
   function today() {
     const w = S.walks.filter((x) => x.dog === 'luna').slice(-1)[0];
-    const walkTxt = w ? (w.end ? 'Done' : 'In progress') : '';
+    const walkTxt = w ? (w.end ? 'Done' : 'Out now') : 'Coming up';
     const steps = [['acheck', 'Checked In', '8:42 AM'], [w && w.end ? 'acheck' : 'aopen', 'Walk', walkTxt], ['acheck', 'Play Time', '9:40 AM'], ['aopen', 'Rest & Recharge', '12:15 PM'], ['aopen', 'Afternoon Play', '2:00 PM']];
     const ups = S.updates.filter((u) => u.dog === 'luna');
     return [
